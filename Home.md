@@ -4,4 +4,5 @@
 
 An Open Source online course platform. It's the FrontEnd that use React.
 
-# How To
+- [[Home]]
+  - [[How To]]
