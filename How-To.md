@@ -2,7 +2,7 @@ A Complete List of Helpful Documents in How To Use, Work And Contribute to the P
 
 - [[Home]]
   - [[How To]]
-    - [[Update Your Fork]]
+    - [Update-Your-Fork](#update-your-fork)
 
 ## Update Your Fork
 
